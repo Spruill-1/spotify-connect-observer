@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/SpotifyConnectObserver.csproj" />
+  <Project Path="tests/SpotifyConnectObserver.Tests.csproj" />
+</Solution>

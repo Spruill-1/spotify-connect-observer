@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>ConnectObserver</RootNamespace>
+    <AssemblyName>spotify-connect-observer</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Google.Protobuf" Version="3.37.1" />
+    <PackageReference Include="Grpc.Tools" Version="2.86.0" PrivateAssets="all" />
+    <Protobuf Include="../protos/**/*.proto" ProtoRoot="../protos" GrpcServices="None" />
+    <InternalsVisibleTo Include="SpotifyConnectObserver.Tests" />
+  </ItemGroup>
+</Project>
