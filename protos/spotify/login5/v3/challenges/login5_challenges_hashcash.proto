@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package spotify.login5.v3.challenges;
+
+// Its own namespace would clash with the message Challenges.
+option csharp_namespace = "Spotify.Login5.V3";
+
+import "google/protobuf/duration.proto";
+
+message HashcashChallenge {
+  bytes prefix = 1;
+  int32 length = 2;
+}
+
+message HashcashSolution {
+  bytes suffix = 1;
+  google.protobuf.Duration duration = 2;
+}

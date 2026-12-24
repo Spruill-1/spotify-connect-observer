@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>ConnectObserver.Tests</RootNamespace>
+    <!-- xUnit1051 wants a cancellation token on every call; these tests are short. -->
+    <NoWarn>$(NoWarn);xUnit1051</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
+    <ProjectReference Include="../src/SpotifyConnectObserver.csproj" />
+    <Using Include="Xunit" />
+  </ItemGroup>
+</Project>
